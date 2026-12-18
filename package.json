@@ -12,7 +12,13 @@
   "dependencies": {
     "@astryxdesign/cli": "^0.7.28",
     "@astryxdesign/core": "^0.7.28",
+    "@astryxdesign/theme-butter": "^0.7.28",
+    "@astryxdesign/theme-chocolate": "^0.7.28",
+    "@astryxdesign/theme-gothic": "^0.7.28",
+    "@astryxdesign/theme-matcha": "^0.7.28",
     "@astryxdesign/theme-neutral": "^0.7.28",
+    "@astryxdesign/theme-stone": "^0.7.28",
+    "@astryxdesign/theme-y2k": "^0.7.28",
     "@headlessui/react": "^2.2.2",
     "@sendgrid/mail": "^8.1.5",
     "@stylexjs/stylex": "^0.19.2",
