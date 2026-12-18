@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local oh-my-claudecode install state (per-machine, not project source)
+.omc/
