@@ -20,6 +20,7 @@
     "@astryxdesign/theme-stone": "^0.7.28",
     "@astryxdesign/theme-y2k": "^0.7.28",
     "@headlessui/react": "^2.2.2",
+    "@lucasmarkes/hairline": "^0.5.1",
     "@sendgrid/mail": "^8.1.5",
     "@stylexjs/stylex": "^0.19.2",
     "axios": "^1.7.9",
